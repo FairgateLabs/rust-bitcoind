@@ -328,7 +328,7 @@ mod tests {
 
         let config = BitcoindConfig::new(
             "bitcoin-regtest".to_string(),
-            "bitcoin/bitcoin:29.1".to_string(),
+            "bitcoin/bitcoin:32.1".to_string(),
             None,
         );
 
@@ -360,7 +360,7 @@ mod tests {
 
         let config = BitcoindConfig::new(
             "bitcoin-regtest".to_string(),
-            "bitcoin/bitcoin:29.1".to_string(),
+            "bitcoin/bitcoin:32.1".to_string(),
             None,
         );
 
@@ -384,9 +384,9 @@ mod tests {
 
         let config = BitcoindConfig::new(
             "bitcoin-regtest".to_string(),
-            "bitcoin/bitcoin:29.1".to_string(),
+            "bitcoin/bitcoin:32.1".to_string(),
             Some(
-                "sha256:de62c536feb629bed65395f63afd02e3a7a777a3ec82fbed773d50336a739319"
+                "sha256:4c7b3041e3be2f48ed8422d235067d583f5bc37d157682932a29fa4f437dfec8"
                     .to_string(),
             ),
         );
@@ -411,7 +411,7 @@ mod tests {
 
         let config = BitcoindConfig::new(
             "bitcoin-regtest".to_string(),
-            "bitcoin/bitcoin:29.1".to_string(),
+            "bitcoin/bitcoin:32.1".to_string(),
             Some(
                 "sha256:79dd32455cf8c268c63e5d0114cc9882a8857e942b1d17a6b8ec40a6d44e3981"
                     .to_string(),
